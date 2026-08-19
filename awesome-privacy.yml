@@ -5351,7 +5351,11 @@ categories:
         description: |
           Web-based file conversion utility, which runs locally on your device using WebAssembly.
           Supports 250+ formats across images, audio, documents, and video.
-
+      - name: PixHeic
+        url: https://pixheic.com
+        openSource: true
+        description: |
+          Web-based HEIC to JPG/PNG file conversion utility processing photos locally via WebAssembly.
   - name: Creativity
     sections:
     - name: Image Editors
